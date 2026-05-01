@@ -33,27 +33,17 @@ export default function LandingPage() {
       <NavbarLayoutFloatingInline
       navItems={[
         {
-          name: "About",
-          id: "about",
-        },
+          name: "About",          id: "about"},
         {
-          name: "Services",
-          id: "features",
-        },
+          name: "Services",          id: "features"},
         {
-          name: "Pricing",
-          id: "pricing",
-        },
+          name: "Pricing",          id: "pricing"},
         {
-          name: "Contact",
-          id: "contact",
-        },
+          name: "Contact",          id: "contact"},
       ]}
       brandName="RecoverMobile"
       button={{
-        text: "Book Now",
-        href: "#contact",
-      }}
+        text: "Book Now",        href: "#contact"}}
     />
   </div>
 
@@ -63,31 +53,19 @@ export default function LandingPage() {
       description="Professional sports massage therapy, delivered directly to your home. Expert recovery for athletes and active individuals, tailored to your schedule."
       buttons={[
         {
-          text: "Book Your Session",
-          href: "#contact",
-        },
+          text: "Book Your Session",          href: "#contact"},
       ]}
       slides={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-making-natural-face-mask_23-2148883845.jpg",
-          imageAlt: "Mobile sports massage therapy home visit",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-making-natural-face-mask_23-2148883845.jpg",          imageAlt: "Mobile sports massage therapy home visit"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-is-relaxing-spa-complex-using-smartphone_169016-22728.jpg",
-          imageAlt: "A young woman is relaxing in a spa complex and using a smartphone",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-is-relaxing-spa-complex-using-smartphone_169016-22728.jpg",          imageAlt: "A young woman is relaxing in a spa complex and using a smartphone"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/young-female-with-grayish-hair-tattoo-practicing-yoga-using-smartphone_343059-955.jpg",
-          imageAlt: "Young female with grayish hair and tattoo practicing yoga and using the smartphone",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/young-female-with-grayish-hair-tattoo-practicing-yoga-using-smartphone_343059-955.jpg",          imageAlt: "Young female with grayish hair and tattoo practicing yoga and using the smartphone"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/mature-woman-looking-her-tablet-home_23-2148404450.jpg",
-          imageAlt: "Mature woman looking on her tablet at home",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/mature-woman-looking-her-tablet-home_23-2148404450.jpg",          imageAlt: "Mature woman looking on her tablet at home"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-resting-sofa_1098-17589.jpg",
-          imageAlt: "Beautiful woman resting on sofa",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-resting-sofa_1098-17589.jpg",          imageAlt: "Beautiful woman resting on sofa"},
       ]}
     />
   </div>
@@ -99,19 +77,13 @@ export default function LandingPage() {
       metrics={[
         {
           icon: CheckCircle,
-          label: "Qualified Therapists",
-          value: "100%",
-        },
+          label: "Qualified Therapists",          value: "100%"},
         {
           icon: Clock,
-          label: "Years Experience",
-          value: "10+",
-        },
+          label: "Years Experience",          value: "10+"},
         {
           icon: MapPin,
-          label: "Areas Covered",
-          value: "20+",
-        },
+          label: "Areas Covered",          value: "20+"},
       ]}
       metricsAnimation="slide-up"
     />
@@ -124,34 +96,16 @@ export default function LandingPage() {
       useInvertedBackground={true}
       features={[
         {
-          id: "f1",
-          label: "Performance",
-          title: "Athletic Maintenance",
-          items: [
-            "Deep Tissue release",
-            "Trigger point therapy",
-            "Pre-event preparation",
-          ],
+          id: "f1",          label: "Performance",          title: "Athletic Maintenance",          items: [
+            "Deep Tissue release",            "Trigger point therapy",            "Pre-event preparation"],
         },
         {
-          id: "f2",
-          label: "Recovery",
-          title: "Injury Rehabilitation",
-          items: [
-            "Post-injury support",
-            "Chronic pain relief",
-            "Joint mobility improvement",
-          ],
+          id: "f2",          label: "Recovery",          title: "Injury Rehabilitation",          items: [
+            "Post-injury support",            "Chronic pain relief",            "Joint mobility improvement"],
         },
         {
-          id: "f3",
-          label: "General",
-          title: "Wellness & Relaxation",
-          items: [
-            "Stress reduction therapy",
-            "Muscle tension relief",
-            "Custom therapeutic plans",
-          ],
+          id: "f3",          label: "General",          title: "Wellness & Relaxation",          items: [
+            "Stress reduction therapy",            "Muscle tension relief",            "Custom therapeutic plans"],
         },
       ]}
       title="Our Specialized Recovery Services"
@@ -167,47 +121,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "p1",
-          name: "Quick Recovery",
-          price: "$75",
-          variant: "30 Min",
-          imageSrc: "http://img.b2bpic.net/free-photo/man-having-body-massage-spa-salon_1098-2211.jpg",
-        },
+          id: "p1",          name: "Quick Recovery",          price: "$75",          variant: "30 Min",          imageSrc: "http://img.b2bpic.net/free-photo/man-having-body-massage-spa-salon_1098-2211.jpg"},
         {
-          id: "p2",
-          name: "Performance Tune-Up",
-          price: "$120",
-          variant: "60 Min",
-          imageSrc: "http://img.b2bpic.net/free-photo/deep-quad-pressure-massage-post-workout-recovery_169016-69196.jpg",
-        },
+          id: "p2",          name: "Performance Tune-Up",          price: "$120",          variant: "60 Min",          imageSrc: "http://img.b2bpic.net/free-photo/deep-quad-pressure-massage-post-workout-recovery_169016-69196.jpg"},
         {
-          id: "p3",
-          name: "Total Deep Reset",
-          price: "$180",
-          variant: "90 Min",
-          imageSrc: "http://img.b2bpic.net/free-photo/doctor-checks-collarbone-shoulder-female-patient-rehab-pain-assessment_169016-71289.jpg",
-        },
+          id: "p3",          name: "Total Deep Reset",          price: "$180",          variant: "90 Min",          imageSrc: "http://img.b2bpic.net/free-photo/doctor-checks-collarbone-shoulder-female-patient-rehab-pain-assessment_169016-71289.jpg"},
         {
-          id: "p4",
-          name: "Maintenance Series",
-          price: "$300",
-          variant: "3 Sessions",
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-man-getting-massage_23-2150649759.jpg",
-        },
+          id: "p4",          name: "Maintenance Series",          price: "$300",          variant: "3 Sessions",          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-man-getting-massage_23-2150649759.jpg"},
         {
-          id: "p5",
-          name: "Athlete Intensive",
-          price: "$450",
-          variant: "5 Sessions",
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-woman-working-spa_23-2150911779.jpg",
-        },
+          id: "p5",          name: "Athlete Intensive",          price: "$450",          variant: "5 Sessions",          imageSrc: "http://img.b2bpic.net/free-photo/side-view-woman-working-spa_23-2150911779.jpg"},
         {
-          id: "p6",
-          name: "Weekend Warrior",
-          price: "$140",
-          variant: "75 Min",
-          imageSrc: "http://img.b2bpic.net/free-photo/therapist-undergoing-physical-therapy-with-female-patient_23-2148836550.jpg",
-        },
+          id: "p6",          name: "Weekend Warrior",          price: "$140",          variant: "75 Min",          imageSrc: "http://img.b2bpic.net/free-photo/therapist-undergoing-physical-therapy-with-female-patient_23-2148836550.jpg"},
       ]}
       title="Available Recovery Packages"
       description="Select from our structured recovery plans designed to suit different athletic and relaxation needs."
@@ -221,55 +145,28 @@ export default function LandingPage() {
       useInvertedBackground={true}
       plans={[
         {
-          id: "basic",
-          badge: "Essential",
-          price: "$75",
-          subtitle: "For quick relief",
-          buttons: [
+          id: "basic",          badge: "Essential",          price: "$75",          subtitle: "For quick relief",          buttons: [
             {
-              text: "Book Now",
-              href: "#contact",
-            },
+              text: "Book Now",              href: "#contact"},
           ],
           features: [
-            "30 mins session",
-            "Consultation",
-            "Mobile travel fee included",
-          ],
+            "30 mins session",            "Consultation",            "Mobile travel fee included"],
         },
         {
-          id: "pro",
-          badge: "Most Popular",
-          price: "$120",
-          subtitle: "For full recovery",
-          buttons: [
+          id: "pro",          badge: "Most Popular",          price: "$120",          subtitle: "For full recovery",          buttons: [
             {
-              text: "Book Now",
-              href: "#contact",
-            },
+              text: "Book Now",              href: "#contact"},
           ],
           features: [
-            "60 mins session",
-            "Tailored treatment",
-            "Mobile travel fee included",
-          ],
+            "60 mins session",            "Tailored treatment",            "Mobile travel fee included"],
         },
         {
-          id: "expert",
-          badge: "Best Value",
-          price: "$180",
-          subtitle: "For deepest healing",
-          buttons: [
+          id: "expert",          badge: "Best Value",          price: "$180",          subtitle: "For deepest healing",          buttons: [
             {
-              text: "Book Now",
-              href: "#contact",
-            },
+              text: "Book Now",              href: "#contact"},
           ],
           features: [
-            "90 mins session",
-            "Custom plan",
-            "Mobile travel fee included",
-          ],
+            "90 mins session",            "Custom plan",            "Mobile travel fee included"],
         },
       ]}
       title="Affordable At-Home Recovery"
@@ -284,59 +181,28 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "1",
-          name: "Sarah Miller",
-          role: "Marathon Runner",
-          company: "Local Athlete",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-woman-working-spa_23-2150911764.jpg",
-        },
+          id: "1",          name: "Sarah Miller",          role: "Marathon Runner",          company: "Local Athlete",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-woman-working-spa_23-2150911764.jpg"},
         {
-          id: "2",
-          name: "David Chen",
-          role: "Cyclist",
-          company: "Pro Rider",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-is-relaxing-spa-complex-using-smartphone_169016-22511.jpg",
-        },
+          id: "2",          name: "David Chen",          role: "Cyclist",          company: "Pro Rider",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-is-relaxing-spa-complex-using-smartphone_169016-22511.jpg"},
         {
-          id: "3",
-          name: "Elena Rodriguez",
-          role: "Yoga Instructor",
-          company: "Studio Owner",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/view-unshaven-woman-home-daily-life-scene_23-2150168742.jpg",
-        },
+          id: "3",          name: "Elena Rodriguez",          role: "Yoga Instructor",          company: "Studio Owner",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/view-unshaven-woman-home-daily-life-scene_23-2150168742.jpg"},
         {
-          id: "4",
-          name: "James Wilson",
-          role: "Crossfit Athlete",
-          company: "Member",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/first-aid-box-healthcare-treatment-graphic_53876-123816.jpg",
-        },
+          id: "4",          name: "James Wilson",          role: "Crossfit Athlete",          company: "Member",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/first-aid-box-healthcare-treatment-graphic_53876-123816.jpg"},
         {
-          id: "5",
-          name: "Lisa Wang",
-          role: "Triathlete",
-          company: "Pro Team",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-woman-sitting-with-mobile-phone-waiting-area_107420-95838.jpg",
-        },
+          id: "5",          name: "Lisa Wang",          role: "Triathlete",          company: "Pro Team",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-woman-sitting-with-mobile-phone-waiting-area_107420-95838.jpg"},
       ]}
       kpiItems={[
         {
-          value: "500+",
-          label: "Home Sessions",
-        },
+          value: "500+",          label: "Home Sessions"},
         {
-          value: "99%",
-          label: "Satisfaction Rate",
-        },
+          value: "99%",          label: "Satisfaction Rate"},
         {
-          value: "150+",
-          label: "Active Athletes",
-        },
+          value: "150+",          label: "Active Athletes"},
       ]}
       title="Client Recovery Stories"
       description="Real feedback from our satisfied athletic and wellness clients."
@@ -348,20 +214,14 @@ export default function LandingPage() {
       useInvertedBackground={true}
       faqs={[
         {
-          id: "q1",
-          title: "Is a table provided?",
-          content: "Yes, we bring our own high-quality portable massage table and all necessary linens.",
-        },
+          id: "q1",          title: "Is a table provided?",          content: "Yes, we bring our own high-quality portable massage table and all necessary linens."},
         {
-          id: "q2",
-          title: "What areas do you cover?",
-          content: "We cover a 20-mile radius around the city center. Please check your zip code during booking.",
-        },
+          id: "q2",          title: "What areas do you cover?",          content: "We cover a 20-mile radius around the city center. Please check your zip code during booking."},
         {
-          id: "q3",
-          title: "Can I cancel my session?",
-          content: "We offer a flexible cancellation policy up to 24 hours before your scheduled session.",
-        },
+          id: "q3",          title: "Can I cancel my session?",          content: "We offer a flexible cancellation policy up to 24 hours before your scheduled session."},
+        {
+          id: "q4",          title: "What do I need to prepare?",          content: "Simply provide a clear, quiet space (approx. 6ft x 3ft) for our massage table. We handle everything else, ensuring you can focus entirely on your relaxation."
+        }
       ]}
       sideTitle="Commonly Asked Questions"
       sideDescription="Everything you need to know about our mobile service."
@@ -373,8 +233,7 @@ export default function LandingPage() {
       <ContactSplit
       useInvertedBackground={false}
       background={{
-        variant: "gradient-bars",
-      }}
+        variant: "gradient-bars"}}
       tag="Get in touch"
       title="Book Your Home Recovery"
       description="Ready to get back to peak performance? Fill in your details to book your session today."
@@ -387,13 +246,9 @@ export default function LandingPage() {
       <FooterLogoReveal
       logoText="RecoverMobile"
       leftLink={{
-        text: "Privacy Policy",
-        href: "#",
-      }}
+        text: "Privacy Policy",        href: "#"}}
       rightLink={{
-        text: "Terms of Service",
-        href: "#",
-      }}
+        text: "Terms of Service",        href: "#"}}
     />
   </div>
       </ReactLenis>
