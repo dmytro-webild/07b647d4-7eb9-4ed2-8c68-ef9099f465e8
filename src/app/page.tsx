@@ -46,6 +46,7 @@ export default function LandingPage() {
       <HeroSplitDualMedia
       title="Professional Sports Massage at Your Doorstep"
       description="Tailored recovery sessions designed for elite athletes and active individuals, brought directly to your home for maximum convenience and performance."
+      background={{ variant: "plain" }}
       tag="Mobile Recovery Services"
       tagIcon={Star}
       rating={5}
@@ -101,7 +102,7 @@ export default function LandingPage() {
       products={[
         { id: "p1", name: "Quick Recovery", price: "$75", variant: "30 Min", imageSrc: "http://img.b2bpic.net/free-photo/man-having-body-massage-spa-salon_1098-2211.jpg" },
         { id: "p2", name: "Performance Tune-Up", price: "$120", variant: "60 Min", imageSrc: "http://img.b2bpic.net/free-photo/deep-quad-pressure-massage-post-workout-recovery_169016-69196.jpg" },
-        { id: "p3", name: "Total Deep Reset", price: "$180", variant: "90 Min", imageSrc: "http://img.b2bpic.net/free-photo/doctor-checks-collarbone-shoulder-female-patient-rehab-pain-assessment_169016-71289.jpg" },
+        { id: "p3", name: "Total Deep Reset", price: "$180", variant: "90 Min", imageSrc: "http://img.b2bpic.net/doctor-checks-collarbone-shoulder-female-patient-rehab-pain-assessment_169016-71289.jpg" },
       ]}
       title="Available Recovery Packages"
       description="Select from our structured recovery plans designed to suit different athletic and relaxation needs."
