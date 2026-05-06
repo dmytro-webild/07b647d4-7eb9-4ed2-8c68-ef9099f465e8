@@ -177,8 +177,4 @@ export default function LandingPage() {
       </ReactLenis>
     </ThemeProvider>
   );
-}"
-    }
-  ],
-  "rawPlan": "I have upgraded the hero section to the new split dual-media layout to provide a more engaging and modern entry point for visitors. The rest of the page remains intact, preserving your existing service and testimonial content while enhancing the overall visual flow of the site."
 }
