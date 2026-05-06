@@ -53,7 +53,7 @@ export default function LandingPage() {
       description="Professional sports massage therapy, delivered directly to your home. Expert recovery for athletes and active individuals, tailored to your schedule."
       buttons={[
         {
-          text: "Book Your Session",          href: "#contact"},
+          text: "Book Your Session Now",          href: "#contact"},
       ]}
       slides={[
         {
