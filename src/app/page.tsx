@@ -181,20 +181,20 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "1",          name: "Sarah Miller",          role: "Marathon Runner",          company: "Local Athlete",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-woman-working-spa_23-2150911764.jpg"},
+          id: "1",          name: "Sarah Miller",          role: "Elite Marathon Runner",          company: "Team Endurance",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/athlete-running-track-high-energy-lifestyle_1150-18456.jpg"},
         {
-          id: "2",          name: "David Chen",          role: "Cyclist",          company: "Pro Rider",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-is-relaxing-spa-complex-using-smartphone_169016-22511.jpg"},
+          id: "2",          name: "David Chen",          role: "Pro Cyclist",          company: "Velocity Racing",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/young-athlete-cyclist-training-intense-outdoors_1150-25611.jpg"},
         {
-          id: "3",          name: "Elena Rodriguez",          role: "Yoga Instructor",          company: "Studio Owner",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/view-unshaven-woman-home-daily-life-scene_23-2150168742.jpg"},
+          id: "3",          name: "Marcus Thorne",          role: "Tech Entrepreneur",          company: "Founder",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/confident-young-entrepreneur-looking-out-window-modern-office_1150-28145.jpg"},
         {
-          id: "4",          name: "James Wilson",          role: "Crossfit Athlete",          company: "Member",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/first-aid-box-healthcare-treatment-graphic_53876-123816.jpg"},
+          id: "4",          name: "Elena Rodriguez",          role: "Crossfit Champion",          company: "Peak Strength",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-lifting-weights-intense-crossfit-session_1150-23412.jpg"},
         {
-          id: "5",          name: "Lisa Wang",          role: "Triathlete",          company: "Pro Team",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-woman-sitting-with-mobile-phone-waiting-area_107420-95838.jpg"},
+          id: "5",          name: "Lisa Wang",          role: "Triathlete",          company: "Iron Pro Team",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/swimmer-resting-after-intense-competition_1150-19345.jpg"},
       ]}
       kpiItems={[
         {
@@ -204,8 +204,8 @@ export default function LandingPage() {
         {
           value: "150+",          label: "Active Athletes"},
       ]}
-      title="Client Recovery Stories"
-      description="Real feedback from our satisfied athletic and wellness clients."
+      title="High-Performance Success Stories"
+      description="Trusted by elite athletes and busy entrepreneurs who refuse to compromise on recovery."
     />
   </div>
 
@@ -220,8 +220,7 @@ export default function LandingPage() {
         {
           id: "q3",          title: "Can I cancel my session?",          content: "We offer a flexible cancellation policy up to 24 hours before your scheduled session."},
         {
-          id: "q4",          title: "What do I need to prepare?",          content: "Simply provide a clear, quiet space (approx. 6ft x 3ft) for our massage table. We handle everything else, ensuring you can focus entirely on your relaxation."
-        }
+          id: "q4",          title: "What do I need to prepare?",          content: "Simply provide a clear, quiet space (approx. 6ft x 3ft) for our massage table. We handle everything else, ensuring you can focus entirely on your relaxation." }
       ]}
       sideTitle="Commonly Asked Questions"
       sideDescription="Everything you need to know about our mobile service."
